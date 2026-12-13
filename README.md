@@ -11,7 +11,7 @@ claude plugin install <name>@skills
 
 | Skill | |
 |---|---|
-| [web-craft](plugins/web-craft) | Style-agnostic web design, UI/UX craft, copy editing, asset quality, and headless-browser verification workflow. |
+| [web-craft](plugins/web-craft) | Keeps agent-built websites from looking like AI slop. Enforces tight copy, sharp assets, layout and contrast checks, and a real headless-browser review. |
 
 ## Mods
 

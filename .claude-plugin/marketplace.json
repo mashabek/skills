@@ -9,7 +9,7 @@
     {
       "name": "web-craft",
       "source": "./plugins/web-craft",
-      "description": "Style-agnostic web design, UI/UX craft, copy editing, visual asset quality, and headless-browser verification workflow"
+      "description": "Keeps agent-built websites from looking like AI slop. Enforces tight copy, sharp assets, layout and contrast checks, and a real headless-browser review."
     },
     {
       "name": "secret-mask",

@@ -1,11 +1,10 @@
 ---
 name: web-craft
 description: >-
-  Style-agnostic web design, UI/UX craft, copy editing, visual asset quality,
-  and headless-browser verification workflow. Use this skill whenever building,
-  redesigning, or polishing any website, landing page, product showcase, web
-  app, dashboard, portfolio, or frontend interface to avoid generic AI templates
-  and visually verify rendered output before shipping.
+  Keeps agent-built websites from looking like AI slop. Enforces tight copy,
+  sharp assets, layout and contrast checks, and a real headless-browser review.
+  Use when building, redesigning, or polishing any website, landing page,
+  product site, portfolio, dashboard, or frontend UI.
 ---
 
 # Web Craft
