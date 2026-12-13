@@ -12,7 +12,7 @@ Or install via the Claude Code marketplace (`claude plugin install <name>@skills
 
 | Skill | |
 |---|---|
-| [web-craft](skills/web-craft) | Keeps agent-built websites from looking like AI slop. Enforces tight copy, sharp assets, layout and contrast checks, and a real headless-browser review. |
+| [web-taste](skills/web-taste) | Keeps agent-built websites from looking like AI slop. Enforces tight copy, sharp assets, layout and contrast checks, and a real headless-browser review. |
 
 ## Mods
 

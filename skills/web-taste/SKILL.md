@@ -1,5 +1,5 @@
 ---
-name: web-craft
+name: web-taste
 description: >-
   Keeps agent-built websites from looking like AI slop. Enforces tight copy,
   sharp assets, layout and contrast checks, and a real headless-browser review.
@@ -7,7 +7,7 @@ description: >-
   product site, portfolio, dashboard, or frontend UI.
 ---
 
-# Web Craft
+# Web Taste
 
 Build websites and web interfaces with intentional design, disciplined copy,
 sharp visual assets, and verified rendering — in any visual style, product

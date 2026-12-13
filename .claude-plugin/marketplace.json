@@ -7,10 +7,10 @@
   },
   "plugins": [
     {
-      "name": "web-craft",
+      "name": "web-taste",
       "source": "./",
       "strict": false,
-      "skills": ["./skills/web-craft"],
+      "skills": ["./skills/web-taste"],
       "description": "Keeps agent-built websites from looking like AI slop. Enforces tight copy, sharp assets, layout and contrast checks, and a real headless-browser review."
     },
     {
