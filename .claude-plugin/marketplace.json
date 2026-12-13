@@ -1,6 +1,6 @@
 {
   "name": "skills",
-  "description": "Skills and mods for Claude Code",
+  "description": "Agent skills and Claude Code mods",
   "owner": {
     "name": "mashabek",
     "url": "https://github.com/mashabek"
@@ -8,7 +8,9 @@
   "plugins": [
     {
       "name": "web-craft",
-      "source": "./plugins/web-craft",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/web-craft"],
       "description": "Keeps agent-built websites from looking like AI slop. Enforces tight copy, sharp assets, layout and contrast checks, and a real headless-browser review."
     },
     {

@@ -1,19 +1,27 @@
 # skills
 
-Skills and mods for Claude Code. Each entry installs on its own.
+Agent skills (Claude Code, Codex, Cursor, Antigravity, and other [Agent Skills](https://agentskills.io)-compatible tools) and hook mods for Claude Code.
+
+## Skills
+
+```bash
+npx skills add mashabek/skills
+```
+
+Or install via the Claude Code marketplace (`claude plugin install <name>@skills`).
+
+| Skill | |
+|---|---|
+| [web-craft](skills/web-craft) | Keeps agent-built websites from looking like AI slop. Enforces tight copy, sharp assets, layout and contrast checks, and a real headless-browser review. |
+
+## Mods
+
+Claude Code mods built on the function-hooks API.
 
 ```bash
 claude plugin marketplace add mashabek/skills
 claude plugin install <name>@skills
 ```
-
-## Skills
-
-| Skill | |
-|---|---|
-| [web-craft](plugins/web-craft) | Keeps agent-built websites from looking like AI slop. Enforces tight copy, sharp assets, layout and contrast checks, and a real headless-browser review. |
-
-## Mods
 
 | Mod | |
 |---|---|
