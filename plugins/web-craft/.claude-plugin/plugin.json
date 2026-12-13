@@ -1,0 +1,19 @@
+{
+  "name": "web-craft",
+  "version": "0.1.0",
+  "description": "Style-agnostic web design, UI/UX craft, copy editing, visual asset quality, and headless-browser verification workflow.",
+  "author": {
+    "name": "mashabek"
+  },
+  "homepage": "https://github.com/mashabek/skills/tree/main/plugins/web-craft",
+  "repository": "https://github.com/mashabek/skills",
+  "keywords": [
+    "web",
+    "design",
+    "ui",
+    "ux",
+    "frontend",
+    "verification",
+    "skill"
+  ]
+}
