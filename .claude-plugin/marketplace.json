@@ -1,30 +1,25 @@
 {
   "name": "skills",
-  "description": "Plugins and skills for Claude Code",
+  "description": "Skills and mods for Claude Code",
   "owner": {
     "name": "mashabek",
     "url": "https://github.com/mashabek"
   },
   "plugins": [
     {
+      "name": "web-craft",
+      "source": "./plugins/web-craft",
+      "description": "Style-agnostic web design, UI/UX craft, copy editing, visual asset quality, and headless-browser verification workflow"
+    },
+    {
       "name": "secret-mask",
-      "source": "./mods/secret-mask",
+      "source": "./plugins/mods/secret-mask",
       "description": "Masks secrets in tool output and prompts before Claude reads them"
     },
     {
       "name": "projector",
-      "source": "./mods/projector",
+      "source": "./plugins/mods/projector",
       "description": "Plays a video inside a pane: YouTube, any yt-dlp URL, or a local file, with sound"
-    },
-    {
-      "name": "example-skill",
-      "source": "./plugins/example-skill",
-      "description": "Template skill plugin. Copy, rename and replace before publishing."
-    },
-    {
-      "name": "web-craft",
-      "source": "./plugins/web-craft",
-      "description": "Style-agnostic web design, UI/UX craft, copy editing, visual asset quality, and headless-browser verification workflow"
     }
   ]
 }
